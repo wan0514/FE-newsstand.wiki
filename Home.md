@@ -74,3 +74,4 @@ FE-NEWSSTAND
 
 ### 4. 기능별 구현 전략
 - [롤링 슬라이드 타이밍 문제 해결](https://github.com/wan0514/FE-newsstand/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-%E2%80%90-%EB%A1%A4%EB%A7%81-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-%ED%83%80%EC%9D%B4%EB%B0%8D-%EB%AC%B8%EC%A0%9C-%EB%B0%8F-%ED%95%B4%EA%B2%B0)
+- [캐러셀 기능 구현 및 컴포넌트 설계 흐름](https://github.com/wan0514/FE-newsstand/wiki/%5B%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%5D-%EC%BA%90%EB%9F%AC%EC%85%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%84%A4%EA%B3%84)
